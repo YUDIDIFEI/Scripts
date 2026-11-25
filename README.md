@@ -69,7 +69,7 @@ python scripts/build_service_rules.py --check
 
 ## AI 聚合规则
 
-为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **33 类服务、177 条域名规则**。更新日期：2026-11-20。
+为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **33 类服务、178 条域名规则**。更新日期：2026-11-25。
 
 2026-09-30 根据 v2fly 于 2026-09-29 合入的 [Gemini Web 更新](https://github.com/v2fly/domain-list-community/commit/ed196cf96f289275116f9a1cc120870f872bd1f9)和 [NotebookLM 更新](https://github.com/v2fly/domain-list-community/commit/ae6df175a4239b8138cbd9c16c9f09ca92e491f1)，补充 `geminiweb-pa.clients.google.com`、`geminiweb-pa.clients6.google.com`、`labstailwind.pa.googleapis.com`。三项均采用精确域名匹配，不扩展到整个 `clients.google.com`、`clients6.google.com` 或 `googleapis.com`；NotebookLM 上游后缀规则在这里收窄为精确主机。依据为已读取的[固定上游快照](https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind)，未找到 Google 官方对这三个具体主机的公开说明，未声称官方逐项确认或真机验证。此次未发现需要修改 Lazy 配置的可证实问题，五端配置保持不变。
 
@@ -91,7 +91,7 @@ python scripts/build_service_rules.py --check
 |---|---:|
 | OpenAI / ChatGPT / Codex / Sora / Sites / Crixet | 22 |
 | Anthropic / Claude | 19 |
-| Google Gemini / Workspace / AI Studio / NotebookLM / Code Assist | 49 |
+| Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist | 50 |
 | GitHub Copilot / GitHub Models | 13 |
 | Perplexity | 5 |
 | xAI / Grok / Grokipedia | 5 |
@@ -123,7 +123,11 @@ python scripts/build_service_rules.py --check
 | Context7 | 1 |
 | Nous Research | 1 |
 
-Google AI 包含 Gemini、Workspace 侧栏、AI Studio、NotebookLM、Jules、Flow、Opal、Antigravity、Stitch 及 Code Assist 的已收录端点。
+Google AI 包含 Gemini、Gemma、Workspace 侧栏、AI Studio、NotebookLM、Jules、Flow、Opal、Antigravity、Stitch 及 Code Assist 的已收录端点。
+
+2026-11-25 根据 v2fly 已合并的 [Google DeepMind / Gemma 更新 #4321](https://github.com/v2fly/domain-list-community/pull/4321)及[固定清单](https://github.com/v2fly/domain-list-community/blob/dfa5b1c2258289bdbee70d06352cca23b9bdac7f/data/google-deepmind)，补充 `gemma.ai` 后缀。主域和多级子域进入 AI，`not-gemma.ai`、`gemma.ai.example.org` 不匹配；每端 AI 现为 53 条精确主机、125 条后缀，共 178 条规则。
+
+网页工具已读取 [Gemma 文档页](https://gemma.ai/)及 [Google DeepMind 的 Gemma 介绍](https://deepmind.google/models/gemma/)。域名的 Google AI 分类采用可靠上游合并记录，不据此扩展共享 Google API、云厂商或第三方依赖。只更新 Google AI 组及聚合清单日期，其他服务日期不变；五端 Lazy / Routing 与生成器无需修改。客户端需刷新正在使用的 AI 远程规则集，并确认 AI 策略组选用了可用代理。
 
 2026-11-20 完整读取 [GitHub Copilot 官方网络清单](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)及其[固定源码快照](https://github.com/github/docs/blob/16d03ddd1bd51eab7407b4ba632200618e6655c2/content/copilot/reference/copilot-allowlist-reference.md)，补齐浏览器云会话 WebSocket 的六个精确主机：
 
@@ -295,6 +299,10 @@ python scripts/build_ai_rules.py --check
 客户端的定时刷新读取的是本仓库已发布版本。上游域名变化需要先人工核对，再更新清单并提交。
 
 ## 验证状态
+
+2026-11-25 在固定 master 的隔离云端快照实际运行通过：三个生成器的生成与 `--check`、69 份 YAML 严格解析、4 份 INI 段结构检查、90 份服务规则与源清单比对，以及五端 Lazy 的 DNS、订阅占位、旁路、五个地区手动组与 REJECT 默认、PayPal 仅美国手动或 REJECT、CN 默认 DIRECT、LAN → AI → PayPal → GitHub → CN → PROXY 顺序、远程链接及策略引用/循环检查。4,620 个域名断言、300 个地区筛选断言、110 个 AI 优先路径检查、90 个功能 URL 正例和 45 个反例通过；Gemma 另通过 25 个主域 / 多级子域 / 伪后缀断言、10 个已有 Google 入口及五端 AI 优先路径检查。用户报告的 Sites 网站、Meta 主机和既有服务回归均通过，`git diff --check` 通过。
+
+本轮完整读取并核对哈希的资料包括 52 份上游清单、Gemma 合并快照及 57 份官方 GitHub 文件，并通过网页工具核对 OpenAI、Claude、GitHub、PayPal、Meta 与 Gemma 资料。[Codex 新 Statsig 模块](https://github.com/openai/codex/blob/c7f0d3da0cbfa775f18da2ea96e55de57426c0b6/codex-rs/statsig/src/evaluations.rs)中的 `ab.chatgpt.com` 已由现有后缀覆盖，相关 URL 与伪后缀 / 自定义域名的 25 项检查通过；插件签名校验使用传入的服务地址，不将任意插件端点归入 AI。44 次云端直接 HTTP 请求在沙箱外重试后仍被出站代理以 403 拒绝，与网页工具的资料读取结果分开记录。没有客户端可执行程序，未进行真机导入、真实节点、DNS、WebSocket / QUIC 或产品联网测试，也无法读取用户设备上的规则缓存和当前 AI 策略选择；五端 Lazy / Routing 配置保持不变。
 
 2026-11-20 在固定 master 的隔离云端快照实际运行通过：三个生成器的生成与 `--check`、69 份 YAML 严格解析、4 份 INI 段结构检查、90 份服务规则与源清单比对，以及五端 Lazy 的 DNS、订阅占位、旁路、地区组与 REJECT 默认、PayPal 仅美国手动或 REJECT、CN 默认 DIRECT、LAN → AI → PayPal → GitHub → CN → PROXY 顺序、远程链接及策略引用/循环检查。4,595 个域名断言、300 个地区筛选断言、110 个 AI 优先路径检查、90 个功能 URL 正例和 45 个反例通过；六个新增 Copilot 主机另通过 210 个精确范围断言和 30 个 AI 优先路径检查，原有 West US、共享父域隔离、用户 Sites / Meta 及既有服务回归均通过，`git diff --check` 通过。
 

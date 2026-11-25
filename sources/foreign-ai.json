@@ -1,6 +1,6 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-11-20",
+  "updated": "2026-11-25",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
@@ -86,15 +86,19 @@
     },
     {
       "id": "google-deepmind",
-      "name": "Google Gemini / Workspace / AI Studio / NotebookLM / Code Assist",
-      "updated": "2026-10-28",
+      "name": "Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist",
+      "updated": "2026-11-25",
       "sources": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
         "https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind",
         "https://github.com/v2fly/domain-list-community/commit/ed196cf96f289275116f9a1cc120870f872bd1f9",
         "https://github.com/v2fly/domain-list-community/commit/ae6df175a4239b8138cbd9c16c9f09ca92e491f1",
         "https://github.com/v2fly/domain-list-community/blob/fa3cb96fbc210b8d6466251a1d71b4a6e63a9c85/data/google-deepmind",
-        "https://github.com/v2fly/domain-list-community/pull/4190"
+        "https://github.com/v2fly/domain-list-community/pull/4190",
+        "https://github.com/v2fly/domain-list-community/blob/dfa5b1c2258289bdbee70d06352cca23b9bdac7f/data/google-deepmind",
+        "https://github.com/v2fly/domain-list-community/pull/4321",
+        "https://gemma.ai/",
+        "https://deepmind.google/models/gemma/"
       ],
       "domains": [
         "ai.google.dev",
@@ -118,6 +122,7 @@
       "suffixes": [
         "deepmind.com",
         "deepmind.google",
+        "gemma.ai",
         "geller-pa.googleapis.com",
         "generativelanguage.googleapis.com",
         "proactivebackend-pa.googleapis.com",
@@ -609,6 +614,7 @@
     "2026-11-08 根据 v2fly 已合并的 GitHub Copilot 与 xAI 更新，精确收录 production-copilot-host-westus.webpubsub.azure.com 并补充 grokbot.com 后缀；不扩展整个 webpubsub.azure.com 或其他 Azure 主机。服务归属依据为上游合并记录，官网与官方域名文档的直接访问受出站策略限制，未确认新域名对应的具体产品功能或完成真机联网验证。",
     "2026-11-08 复核 Anthropic 新增的 http-intake.logs.us5.datadoghq.com 与 o1158394.ingest.us.sentry.io：上游均标为 telemetry，前者为共享 Datadog 入口，后者的合并说明引用旧版实现；维持通用遥测不纳入 AI 的范围，不因上游新增而自动收录。",
     "2026-11-18 根据 v2fly 已合并的 ElevenLabs 分类新增 elevenlabsusercontent.com 后缀，覆盖主域及多级子域；CDN 服务归属依据为上游合并记录，官方文档及域名的直接请求受出站策略限制，未声称实时官网核实、内容访问或真机联网验证。",
-    "2026-11-20 通过网页工具及 github/docs 固定快照核对 GitHub Copilot 官方网络清单，补齐 production-copilot-host、production-copilot-host-austriaeast、production-copilot-host-centralus、production-copilot-host-centralus-02、production-copilot-host-eastasia、production-copilot-host-westus3 在 webpubsub.azure.com 下的六个精确主机，用于浏览器云会话事件与更新的 WebSocket 连接；westus 已收录不重复添加。不扩展其额外子域、其他 WebPubSub 主机或 Azure 父域；官方清单中的共享实验/遥测、通用 Foundry 下载域名及动态存储通配符不自动纳入 AI。云端直接 HTTP 请求仍受出站策略限制，未进行 WebSocket 或客户端真机联网验证。"
+    "2026-11-20 通过网页工具及 github/docs 固定快照核对 GitHub Copilot 官方网络清单，补齐 production-copilot-host、production-copilot-host-austriaeast、production-copilot-host-centralus、production-copilot-host-centralus-02、production-copilot-host-eastasia、production-copilot-host-westus3 在 webpubsub.azure.com 下的六个精确主机，用于浏览器云会话事件与更新的 WebSocket 连接；westus 已收录不重复添加。不扩展其额外子域、其他 WebPubSub 主机或 Azure 父域；官方清单中的共享实验/遥测、通用 Foundry 下载域名及动态存储通配符不自动纳入 AI。云端直接 HTTP 请求仍受出站策略限制，未进行 WebSocket 或客户端真机联网验证。",
+    "2026-11-25 根据 v2fly 已合并的 Google DeepMind / Gemma 更新补充 gemma.ai 后缀，覆盖主域及多级子域，伪后缀不匹配。网页工具已读取该域名的 Gemma 文档页及 Google DeepMind 的 Gemma 介绍；域名的 Google AI 分类采用可靠上游合并记录，不因此扩展共享 Google API、云厂商或第三方依赖。未进行客户端真机导入、真实节点、DNS 或产品联网验证。"
   ]
 }
