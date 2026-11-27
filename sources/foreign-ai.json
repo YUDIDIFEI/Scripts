@@ -1,6 +1,6 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-11-25",
+  "updated": "2026-11-27",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
@@ -594,6 +594,20 @@
       "domains": [],
       "suffixes": [
         "nousresearch.com"
+      ]
+    },
+    {
+      "id": "devmachine",
+      "name": "DevMachine",
+      "updated": "2026-11-27",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4322",
+        "https://github.com/v2fly/domain-list-community/blob/3fe72234c577482685fe846e781c4fa8f5c810f2/data/category-ai-ru",
+        "https://devmachine.ai/"
+      ],
+      "domains": [],
+      "suffixes": [
+        "devmachine.ai"
       ]
     }
   ],
