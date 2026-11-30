@@ -91,15 +91,17 @@
     },
     {
       "id": "Microsoft", "name": "Microsoft 通用服务", "tier": "individual", "source": "microsoft",
-      "updated": "2026-11-16",
+      "updated": "2026-11-30",
       "sources": [
         "https://github.com/v2fly/domain-list-community/blob/1daade8c4bb957d21d1f5c09c2b050d699e8e96c/data/microsoft",
         "https://github.com/v2fly/domain-list-community/blob/1daade8c4bb957d21d1f5c09c2b050d699e8e96c/data/bing",
         "https://github.com/v2fly/domain-list-community/pull/4219",
         "https://github.com/v2fly/domain-list-community/blob/56f065177fdc7e314a928b403bd9a19e94d09e7d/data/microsoft-dev",
-        "https://github.com/v2fly/domain-list-community/pull/4282"
+        "https://github.com/v2fly/domain-list-community/pull/4282",
+        "https://github.com/v2fly/domain-list-community/pull/4319",
+        "https://github.com/v2fly/domain-list-community/blob/99b3169c537639873b56499d3412232b52b6b59b/data/microsoft"
       ],
-      "domains": ["dotnetcli.trafficmanager.net", "sundry-star-net-geo.trafficmanager.net"],
+      "domains": ["aurora-customization-usw2.lithium.com", "dotnetcli.trafficmanager.net", "sundry-star-net-geo.trafficmanager.net"],
       "suffixes": ["bing.com", "bingstatic.com", "live.com", "microsoft.com", "microsoftonline.com", "msauth.net", "msftauth.net", "msftstatic.com", "office.com", "office365.com", "outlook.com"]
     },
     {

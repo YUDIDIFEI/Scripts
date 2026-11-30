@@ -1,8 +1,9 @@
 # Microsoft 通用服务 - overseas routing rules
-# Updated: 2026-11-16 | Rules: 13
+# Updated: 2026-11-30 | Rules: 14
 # Generated from sources/foreign-services.json; edit the source manifest.
 # Source and scope: README.md | License: THIRD_PARTY_NOTICES.md
 domain_set:
+  - aurora-customization-usw2.lithium.com
   - dotnetcli.trafficmanager.net
   - sundry-star-net-geo.trafficmanager.net
 domain_suffix_set:
