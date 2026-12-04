@@ -1,6 +1,6 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
@@ -398,7 +398,7 @@
     {
       "id": "meta-ai",
       "name": "Meta AI / Muse / Llama / SAM",
-      "updated": "2026-10-28",
+      "updated": "2026-12-04",
       "sources": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-ai-!cn",
         "https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/category-ai-!cn",
@@ -413,24 +413,26 @@
         "https://github.com/facebookresearch/sam-3d-objects/blob/f91db411c50efee93d8db7aeb323885650f6f722/README.md",
         "https://github.com/facebookresearch/sam2/blob/2b90b9f5ceec907a1c18123530e92e794ad901a4/demo/frontend/src/demo/DemoConfig.tsx",
         "https://github.com/v2fly/domain-list-community/blob/420c0e7b880c107aa984b3b061997a815c1a0d62/data/meta",
-        "https://github.com/v2fly/domain-list-community/pull/4195"
+        "https://github.com/v2fly/domain-list-community/pull/4195",
+        "https://github.com/v2fly/domain-list-community/pull/4348",
+        "https://github.com/v2fly/domain-list-community/blob/f3813aaebe12433cbbe0489cdc0fdec72e677aa7/data/meta-ai"
       ],
       "domains": [
         "accountscenter.meta.com",
-        "ai.meta.com",
-        "aidemos.meta.com",
         "ar.graph.meta.com",
         "auth.meta.com",
         "meta.graph.meta.com",
-        "sam2.metademolab.com",
-        "www.aidemos.meta.com"
+        "sam2.metademolab.com"
       ],
       "suffixes": [
+        "ai.meta.com",
+        "aidemos.meta.com",
         "llama.com",
         "meta.ai",
         "metaaiusercontent.com",
         "metaaivm.com",
-        "muse.ai"
+        "muse.ai",
+        "vibes.ai"
       ]
     },
     {
