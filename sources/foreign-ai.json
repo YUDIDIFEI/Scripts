@@ -1,6 +1,6 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
@@ -90,7 +90,7 @@
     {
       "id": "google-deepmind",
       "name": "Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist",
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
         "https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind",
@@ -103,7 +103,9 @@
         "https://gemma.ai/",
         "https://deepmind.google/models/gemma/",
         "https://github.com/v2fly/domain-list-community/pull/4444",
-        "https://github.com/v2fly/domain-list-community/blob/22575fe669734d58b6bd9da26801ebe1979ca619/data/google-deepmind"
+        "https://github.com/v2fly/domain-list-community/blob/22575fe669734d58b6bd9da26801ebe1979ca619/data/google-deepmind",
+        "https://github.com/v2fly/domain-list-community/pull/4449",
+        "https://github.com/v2fly/domain-list-community/blob/9619dcd70a79d5e010b030fcae933d4a854ab387/data/google-deepmind"
       ],
       "domains": [
         "ai.google.dev",
@@ -164,7 +166,8 @@
         "antigravity.google",
         "antigravity.google.com",
         "antigravity-unleash.goog",
-        "stitch.withgoogle.com"
+        "stitch.withgoogle.com",
+        "g.ai"
       ]
     },
     {
@@ -622,6 +625,32 @@
       "domains": [],
       "suffixes": [
         "devmachine.ai"
+      ]
+    },
+    {
+      "id": "undetectable-ai",
+      "name": "Undetectable AI",
+      "updated": "2026-12-16",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4455",
+        "https://github.com/v2fly/domain-list-community/blob/0f8b3a25306836ebfe11e09bb056327ca24bf170/data/category-ai-!cn"
+      ],
+      "domains": [],
+      "suffixes": [
+        "undetectable.ai"
+      ]
+    },
+    {
+      "id": "kvantora",
+      "name": "Kvantora",
+      "updated": "2026-12-16",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4434",
+        "https://github.com/v2fly/domain-list-community/blob/f18536e76e8eb3631ab2a896372c80837f1897ce/data/category-ai-ru"
+      ],
+      "domains": [],
+      "suffixes": [
+        "kvantora.ai"
       ]
     }
   ],

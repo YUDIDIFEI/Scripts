@@ -35,6 +35,8 @@ AI 维持一份聚合规则，不按平台拆分。规则库另提供 17 份主�
 
 2026-10-19 根据 v2fly 已合并的 [Prime Video 更新 #4041](https://github.com/v2fly/domain-list-community/pull/4041)及[固定提交清单](https://github.com/v2fly/domain-list-community/blob/84394e467557d986c67341c90e36ca7e698d3860/data/primevideo)，为五端 `PrimeVideo` 独立规则补充精确主机 `amazon.pv-cdn.net`，每端该清单现为 6 条规则。上游合并的是 `pv-cdn.net` 后缀，原始 PR 标题明确指向该 Amazon 主机；本仓库按现有证据收窄为精确匹配。其额外子域和其他 `pv-cdn.net` 主机沿用原有分流。Prime Video 官方帮助页的直接访问被出站策略以 403 拒绝，未声称完成官方归属逐项核实、播放或解锁测试。五端可选 `Routing` 片段已有 `PrimeVideo` 引用，手动启用该片段后走 `PROXY`；Lazy 仍只预置 AI、PayPal、GitHub，不自动加载 Prime Video。其他服务的更新日期及 AI 清单保持不变。
 
+2026-12-16 五端 YouTube 独立规则新增 `youtube-3rd-party.com` 后缀，使用可选 Routing 的客户端刷新 YouTube 规则集后走 `PROXY`。[上游合并记录](https://github.com/v2fly/domain-list-community/pull/4445)
+
 2026-11-30 五端 Microsoft 独立规则新增精确主机 `aurora-customization-usw2.lithium.com`，用于 Microsoft Tech Community 加载 JavaScript 和 CSS。使用可选 Routing 的客户端刷新 Microsoft 规则集后，该主机走 `PROXY`。每端 Microsoft 共 14 条规则。[上游合并记录 #4319](https://github.com/v2fly/domain-list-community/pull/4319)
 
 2026-11-16 根据 v2fly 已合并的 [Microsoft 开发下载更新 #4282](https://github.com/v2fly/domain-list-community/pull/4282)及[固定 Microsoft Dev 清单](https://github.com/v2fly/domain-list-community/blob/56f065177fdc7e314a928b403bd9a19e94d09e7d/data/microsoft-dev)，为五端 `Microsoft` 独立规则补充精确主机 `dotnetcli.trafficmanager.net`、`sundry-star-net-geo.trafficmanager.net`。每端 Microsoft 现为 2 条精确主机、11 条后缀，共 13 条规则。上游将 VS Code 的精确条目从 Microsoft 移至 Microsoft Dev 分类；本仓库的 `microsoft.com` 后缀已经覆盖 `vscode.download.prss.microsoft.com` 和 `builds.dotnet.microsoft.com`，不重复添加这两个下载主机。
@@ -71,7 +73,7 @@ python scripts/build_service_rules.py --check
 
 ## AI 聚合规则
 
-为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **34 类服务、187 条域名规则**。更新日期：2026-12-13。
+为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **36 类服务、190 条域名规则**。更新日期：2026-12-16。
 
 2026-09-30 根据 v2fly 于 2026-09-29 合入的 [Gemini Web 更新](https://github.com/v2fly/domain-list-community/commit/ed196cf96f289275116f9a1cc120870f872bd1f9)和 [NotebookLM 更新](https://github.com/v2fly/domain-list-community/commit/ae6df175a4239b8138cbd9c16c9f09ca92e491f1)，补充 `geminiweb-pa.clients.google.com`、`geminiweb-pa.clients6.google.com`、`labstailwind.pa.googleapis.com`。三项均采用精确域名匹配，不扩展到整个 `clients.google.com`、`clients6.google.com` 或 `googleapis.com`；NotebookLM 上游后缀规则在这里收窄为精确主机。依据为已读取的[固定上游快照](https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind)，未找到 Google 官方对这三个具体主机的公开说明，未声称官方逐项确认或真机验证。此次未发现需要修改 Lazy 配置的可证实问题，五端配置保持不变。
 
@@ -93,7 +95,7 @@ python scripts/build_service_rules.py --check
 |---|---:|
 | OpenAI / ChatGPT / Codex / Sora / Sites / Crixet | 23 |
 | Anthropic / Claude | 19 |
-| Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist | 57 |
+| Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist | 58 |
 | GitHub Copilot / GitHub Models | 13 |
 | Perplexity | 5 |
 | xAI / Grok / Grokipedia | 5 |
@@ -125,6 +127,10 @@ python scripts/build_service_rules.py --check
 | Context7 | 1 |
 | Nous Research | 1 |
 | DevMachine | 1 |
+| Undetectable AI | 1 |
+| Kvantora | 1 |
+
+2026-12-16 五端 AI 规则新增 `g.ai`、`undetectable.ai` 和 `kvantora.ai` 后缀。`g.ai` 跳转到 Google 搜索后，后续请求按目标主机重新匹配。[Google 搜索 AI 模式入口](https://github.com/v2fly/domain-list-community/pull/4449) · [Undetectable AI](https://github.com/v2fly/domain-list-community/pull/4455) · [Kvantora](https://github.com/v2fly/domain-list-community/pull/4434)
 
 2026-12-13 五端 AI 规则补齐 Google AI 的 7 个入口。Antigravity 网页和 API 使用 `antigravity.google.com` 后缀，静态资源精确匹配 `antigravity.static.usercontent.goog`。AI Studio 新增三个精确主机，Gemini Code Assist 新增两个精确主机。刷新 AI 规则集即可应用。[上游合并记录 #4444](https://github.com/v2fly/domain-list-community/pull/4444)
 

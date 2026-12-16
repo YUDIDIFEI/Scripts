@@ -4,8 +4,10 @@
   "groups": [
     {
       "id": "YouTube", "name": "YouTube", "tier": "individual", "source": "youtube",
+      "updated": "2026-12-16",
+      "sources": ["https://github.com/v2fly/domain-list-community/pull/4445", "https://github.com/v2fly/domain-list-community/blob/59d75c314bb3de43e8f864dc86d35bf588d9fff7/data/youtube"],
       "domains": ["youtube-ui.l.google.com", "youtube.googleapis.com"],
-      "suffixes": ["googlevideo.com", "withyoutube.com", "youtu.be", "youtube-nocookie.com", "youtube.com", "youtubeeducation.com", "youtubei.googleapis.com", "youtubekids.com", "yt.be", "ytimg.com"]
+      "suffixes": ["googlevideo.com", "withyoutube.com", "youtu.be", "youtube-3rd-party.com", "youtube-nocookie.com", "youtube.com", "youtubeeducation.com", "youtubei.googleapis.com", "youtubekids.com", "yt.be", "ytimg.com"]
     },
     {
       "id": "Netflix", "name": "Netflix", "tier": "individual", "source": "netflix",

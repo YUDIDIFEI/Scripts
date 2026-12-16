@@ -1,5 +1,5 @@
 # YouTube - overseas routing rules
-# Updated: 2026-09-25 | Rules: 12
+# Updated: 2026-12-16 | Rules: 13
 # Generated from sources/foreign-services.json; edit the source manifest.
 # Source and scope: README.md | License: THIRD_PARTY_NOTICES.md
 DOMAIN,youtube-ui.l.google.com
@@ -7,6 +7,7 @@ DOMAIN,youtube.googleapis.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtubeeducation.com
