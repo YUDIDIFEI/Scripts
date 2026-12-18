@@ -1,12 +1,12 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
       "id": "openai",
       "name": "OpenAI / ChatGPT / Codex / Sora / Sites / Crixet",
-      "updated": "2026-12-07",
+      "updated": "2026-12-18",
       "sources": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
@@ -20,7 +20,9 @@
         "https://github.com/openai/codex/blob/7b44ac1661433ae3a6f375fde873fa7123c935fe/codex-rs/cli/src/exec_server_command.rs",
         "https://github.com/openai/codex/blob/7b44ac1661433ae3a6f375fde873fa7123c935fe/codex-rs/agent-identity/src/lib.rs",
         "https://github.com/v2fly/domain-list-community/pull/4358",
-        "https://github.com/v2fly/domain-list-community/blob/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/openai"
+        "https://github.com/v2fly/domain-list-community/blob/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/openai",
+        "https://github.com/v2fly/domain-list-community/pull/4468",
+        "https://github.com/v2fly/domain-list-community/blob/2f260771fed4ae632a333a30140d8eff8819bf67/data/openai"
       ],
       "domains": [
         "openaiapi-site.azureedge.net",
@@ -41,6 +43,7 @@
         "oaiusercontent.com",
         "openai.com",
         "openai.org",
+        "openaifoundation.org",
         "openaimerge.com",
         "searchgpt.com",
         "sora.com",
