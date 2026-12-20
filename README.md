@@ -73,7 +73,7 @@ python scripts/build_service_rules.py --check
 
 ## AI 聚合规则
 
-为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **36 类服务、191 条域名规则**。更新日期：2026-12-18。
+为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **39 类服务、198 条域名规则**。更新日期：2026-12-20。
 
 2026-09-30 根据 v2fly 于 2026-09-29 合入的 [Gemini Web 更新](https://github.com/v2fly/domain-list-community/commit/ed196cf96f289275116f9a1cc120870f872bd1f9)和 [NotebookLM 更新](https://github.com/v2fly/domain-list-community/commit/ae6df175a4239b8138cbd9c16c9f09ca92e491f1)，补充 `geminiweb-pa.clients.google.com`、`geminiweb-pa.clients6.google.com`、`labstailwind.pa.googleapis.com`。三项均采用精确域名匹配，不扩展到整个 `clients.google.com`、`clients6.google.com` 或 `googleapis.com`；NotebookLM 上游后缀规则在这里收窄为精确主机。依据为已读取的[固定上游快照](https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind)，未找到 Google 官方对这三个具体主机的公开说明，未声称官方逐项确认或真机验证。此次未发现需要修改 Lazy 配置的可证实问题，五端配置保持不变。
 
@@ -129,6 +129,11 @@ python scripts/build_service_rules.py --check
 | DevMachine | 1 |
 | Undetectable AI | 1 |
 | Kvantora | 1 |
+| Lovable | 3 |
+| v0 | 3 |
+| Bolt | 1 |
+
+2026-12-20 五端 AI 规则收录 Lovable（`lovable.app`、`lovable.dev`、`lovableproject.com`）、v0（`v0.app`、`v0.com`、`v0.dev`）及 Bolt（`bolt.new`）。这些后缀覆盖平台自身域名下的多级子域，包括托管项目；自定义域名按其实际主机匹配。[上游合并记录 #4373](https://github.com/v2fly/domain-list-community/pull/4373) · [v0 域名清单](https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/vercel)
 
 2026-12-18 五端 AI 规则新增 OpenAI Foundation 网站后缀 `openaifoundation.org`，覆盖主域及各级子域。[v2fly 合并记录 #4468](https://github.com/v2fly/domain-list-community/pull/4468)
 

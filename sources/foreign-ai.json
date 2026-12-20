@@ -1,6 +1,6 @@
 {
   "name": "Foreign AI",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "description": "常用国外 AI 服务的域名分流；不是全量网络依赖白名单。",
   "services": [
     {
@@ -654,6 +654,50 @@
       "domains": [],
       "suffixes": [
         "kvantora.ai"
+      ]
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "updated": "2026-12-20",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4373",
+        "https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/category-ai-!cn"
+      ],
+      "domains": [],
+      "suffixes": [
+        "lovable.app",
+        "lovable.dev",
+        "lovableproject.com"
+      ]
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "updated": "2026-12-20",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4373",
+        "https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/category-ai-!cn",
+        "https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/vercel"
+      ],
+      "domains": [],
+      "suffixes": [
+        "v0.app",
+        "v0.com",
+        "v0.dev"
+      ]
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "updated": "2026-12-20",
+      "sources": [
+        "https://github.com/v2fly/domain-list-community/pull/4373",
+        "https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/category-ai-!cn"
+      ],
+      "domains": [],
+      "suffixes": [
+        "bolt.new"
       ]
     }
   ],
