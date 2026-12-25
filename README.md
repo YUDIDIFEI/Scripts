@@ -35,6 +35,8 @@ AI 维持一份聚合规则，不按平台拆分。规则库另提供 17 份主�
 
 2026-10-19 根据 v2fly 已合并的 [Prime Video 更新 #4041](https://github.com/v2fly/domain-list-community/pull/4041)及[固定提交清单](https://github.com/v2fly/domain-list-community/blob/84394e467557d986c67341c90e36ca7e698d3860/data/primevideo)，为五端 `PrimeVideo` 独立规则补充精确主机 `amazon.pv-cdn.net`，每端该清单现为 6 条规则。上游合并的是 `pv-cdn.net` 后缀，原始 PR 标题明确指向该 Amazon 主机；本仓库按现有证据收窄为精确匹配。其额外子域和其他 `pv-cdn.net` 主机沿用原有分流。Prime Video 官方帮助页的直接访问被出站策略以 403 拒绝，未声称完成官方归属逐项核实、播放或解锁测试。五端可选 `Routing` 片段已有 `PrimeVideo` 引用，手动启用该片段后走 `PROXY`；Lazy 仍只预置 AI、PayPal、GitHub，不自动加载 Prime Video。其他服务的更新日期及 AI 清单保持不变。
 
+2026-12-25 PayPal 规则新增官方状态页精确主机 `www.paypal-status.com`。可选 Common 规则新增 Reddit 上传域名后缀 `reddituploads.com`。[PayPal 开发者文档](https://developer.paypal.com/api/rest) · [Reddit 上游变更](https://github.com/v2fly/domain-list-community/pull/4539)
+
 2026-12-16 五端 YouTube 独立规则新增 `youtube-3rd-party.com` 后缀，使用可选 Routing 的客户端刷新 YouTube 规则集后走 `PROXY`。[上游合并记录](https://github.com/v2fly/domain-list-community/pull/4445)
 
 2026-11-30 五端 Microsoft 独立规则新增精确主机 `aurora-customization-usw2.lithium.com`，用于 Microsoft Tech Community 加载 JavaScript 和 CSS。使用可选 Routing 的客户端刷新 Microsoft 规则集后，该主机走 `PROXY`。每端 Microsoft 共 14 条规则。[上游合并记录 #4319](https://github.com/v2fly/domain-list-community/pull/4319)
@@ -73,7 +75,7 @@ python scripts/build_service_rules.py --check
 
 ## AI 聚合规则
 
-为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **39 类服务、198 条域名规则**。更新日期：2026-12-20。
+为 Clash / Mihomo、Loon、Stash、Shadowrocket、Egern 分别提供可远程引用的规则集。五份文件来自同一清单，当前覆盖 **39 类服务、202 条域名规则**。更新日期：2026-12-25。
 
 2026-09-30 根据 v2fly 于 2026-09-29 合入的 [Gemini Web 更新](https://github.com/v2fly/domain-list-community/commit/ed196cf96f289275116f9a1cc120870f872bd1f9)和 [NotebookLM 更新](https://github.com/v2fly/domain-list-community/commit/ae6df175a4239b8138cbd9c16c9f09ca92e491f1)，补充 `geminiweb-pa.clients.google.com`、`geminiweb-pa.clients6.google.com`、`labstailwind.pa.googleapis.com`。三项均采用精确域名匹配，不扩展到整个 `clients.google.com`、`clients6.google.com` 或 `googleapis.com`；NotebookLM 上游后缀规则在这里收窄为精确主机。依据为已读取的[固定上游快照](https://github.com/v2fly/domain-list-community/blob/2d71342eea1720da57261b55663c9d55619e9b1c/data/google-deepmind)，未找到 Google 官方对这三个具体主机的公开说明，未声称官方逐项确认或真机验证。此次未发现需要修改 Lazy 配置的可证实问题，五端配置保持不变。
 
@@ -95,7 +97,7 @@ python scripts/build_service_rules.py --check
 |---|---:|
 | OpenAI / ChatGPT / Codex / Sora / Sites / Crixet | 24 |
 | Anthropic / Claude | 19 |
-| Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist | 58 |
+| Google Gemini / Gemma / Workspace / AI Studio / NotebookLM / Code Assist | 62 |
 | GitHub Copilot / GitHub Models | 13 |
 | Perplexity | 5 |
 | xAI / Grok / Grokipedia | 5 |
@@ -132,6 +134,8 @@ python scripts/build_service_rules.py --check
 | Lovable | 3 |
 | v0 | 3 |
 | Bolt | 1 |
+
+2026-12-25 Google AI 新增 `ai.dev` 后缀、`ai.google` 精确主机和两个 AI Studio Applets 后端。开发者站 `ai.google.dev` 扩展到子域，七个 Google API 后端收窄为精确主机。[Google AI](https://ai.google/) · [上游规则变更](https://github.com/v2fly/domain-list-community/pull/4542)
 
 2026-12-20 五端 AI 规则收录 Lovable（`lovable.app`、`lovable.dev`、`lovableproject.com`）、v0（`v0.app`、`v0.com`、`v0.dev`）及 Bolt（`bolt.new`）。这些后缀覆盖平台自身域名下的多级子域，包括托管项目；自定义域名按其实际主机匹配。[上游合并记录 #4373](https://github.com/v2fly/domain-list-community/pull/4373) · [v0 域名清单](https://github.com/v2fly/domain-list-community/blob/d54562a1d8260b1e2a7391985caaa9f3b5b03174/data/vercel)
 
